@@ -10,6 +10,21 @@ The `<ph-window>` element is the main element for each application.
 
 To make a macOS vibrancy effect appear, set the *vibrancy*'s type in the `data-vibrancy` attribute. The possible types depend on electron. The are listed on [Electron Browser Window](https://electronjs.org/docs/api/browser-window#class-browserwindow).
 
+# Window Content
+
+The `<window-content>` element is used to define the window's real content after the header toolbar and before the footer toolbar.
+It is recommended to use it within the `<ph-window>` element.
+
+```html
+<ph-window>
+  ...
+  <window-content>
+    ...
+  </window-content>
+  ...
+</ph-window>
+```
+
 ## Context
 
 A `<ph-window>` itself does not look very interesting. To make the magic happen, you should combine it with `<window-content>` & `<tool-bar>`'s.
