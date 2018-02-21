@@ -1,3 +1,3 @@
 [Window](Window)
-* [Window Content](Window#context)
+* [Window Content](Window#window-content)
 * [Vibrancy](Window#vibrancy)
